@@ -1,5 +1,5 @@
 name = "free-ai-gateway"
-main = "src/index.html"
+main = "src/index.js"
 compatibility_date = "2025-01-01"
 
 [assets]
